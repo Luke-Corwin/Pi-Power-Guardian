@@ -114,11 +114,11 @@ When the LED is disconnected, the circuit is open. Voltage should remain availab
 - [x] Default address confirmed as `0x40`
 - [x] LED test circuit assembled
 - [x] LED voltage measured
-- [ ] INA260 voltage recorded
-- [ ] INA260 current recorded
-- [ ] INA260 power recorded
-- [ ] No-load readings recorded
-- [ ] Measurements compared with calculated values
+- [x] INA260 voltage recorded
+- [x] INA260 current recorded
+- [x] INA260 power recorded
+- [x] No-load readings recorded
+- [x] Measurements compared with calculated values
 - [ ] Higher-current load tested with appropriate equipment
 
 ## Conclusion
